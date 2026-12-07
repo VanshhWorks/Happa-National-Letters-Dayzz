@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Rubuuu 💌💗</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;1,600&family=DM+Sans:wght@400;600&display=swap');
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top, #fff0f6, #f7dce8);
+      color: #754158;
+      font-family: 'DM Sans', sans-serif;
+      min-height: 100vh;
+    }
+
+    main {
+      max-width: 950px;
+      margin: auto;
+      padding: 30px 18px 60px;
+      text-align: center;
+    }
+
+    .stamp {
+      font-size: 40px;
+      background: #fff8f4;
+      border: 1px dashed #d58ba5;
+      border-radius: 50%;
+      width: 78px;
+      height: 78px;
+      display: grid;
+      place-items: center;
+      margin: auto;
+      transform: rotate(-8deg);
+    }
+
+    h1 {
+      font: 600 clamp(38px, 7vw, 65px) 'Playfair Display', serif;
+      color: #963e60;
+      margin: 20px 0;
+    }
+
+    h1 em {
+      color: #d45d82;
+    }
+
+    .intro {
+      font-size: 17px;
+      line-height: 1.8;
+      max-width: 620px;
+      margin: auto;
+    }
+
+    .scribble {
+      font: 30px 'Caveat', cursive;
+      color: #c34e78;
+      margin: 18px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 17px;
+      margin-top: 30px;
+    }
+
+    .card {
+      border: 1px solid #f0cbd9;
+      background: #fffdf8;
+      border-radius: 18px;
+      padding: 22px 17px;
+      text-align: left;
+      min-height: 160px;
+      cursor: pointer;
+      box-shadow: 0 9px 22px rgba(141, 59, 87, 0.07);
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px) rotate(-1deg);
+    }
+
+    .card span {
+      font-size: 27px;
+    }
+
+    .card h3 {
+      font: 600 21px 'Playfair Display', serif;
+      color: #974260;
+      margin: 12px 0 8px;
+    }
+
+    .card p {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #9a7182;
+      margin: 0;
+    }
+
+    .end {
+      font: 30px 'Caveat', cursive;
+      color: #b64d70;
+      margin: 38px 0;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(66, 24, 44, 0.67);
+      backdrop-filter: blur(5px);
+      align-items: center;
+      justify-content: center;
+      padding: 15px;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .paper {
+      background: #fffaf2;
+      border: 1px solid #f1d9df;
+      width: min(650px, 100%);
+      max-height: 88vh;
+      overflow: auto;
+      padding: 35px clamp(22px, 6vw, 55px);
+      border-radius: 9px;
+      position: relative;
+      box-shadow: 0 25px 70px rgba(39, 11, 27, 0.33);
+    }
+
+    .paper::before {
+      content: '';
+      position: absolute;
+      inset: 12px;
+      border: 1px solid #efd8dc;
+      pointer-events: none;
+    }
+
+    .close {
+      position: absolute;
+      right: 17px;
+      top: 15px;
+      border: 0;
+      border-radius: 50%;
+      width: 34px;
+      height: 34px;
+      background: #f8e0e9;
+      color: #93415e;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    .paper h2 {
+      font: 600 34px 'Playfair Display', serif;
+      color: #963e60;
+    }
+
+    .text {
+      font: 26px/1.55 'Caveat', cursive;
+      white-space: pre-line;
+      text-align: left;
+    }
+
+    .sign {
+      font: 30px 'Caveat', cursive;
+      color: #c34e78;
+      text-align: left;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 650px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 430px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="stamp">💌</div>
+    <h1>Heyyy <em>RUBUUU</em><br>CUTUUUU HEHEHEHHEHEE!!</h1>
+    <p class="intro">HIIII MY CUTUUUUU 😭💗 I made u this lil website coz I LOVEEE YOUZZZ SOOO MUCHHH and one message is not enough for my Rubuuuu hehehee. Open all the letters okayyy?? MWAHZIESSS 💋</p>
+    <div class="scribble">For my Rubuu, my cutuu patootuuu ♡</div>
+
+    <div class="grid">
+      <button class="card" data-letter="love">
+        <span>💕</span>
+        <h3>WHY I LOVEEE UZZZ</h3>
+        <p>Open this my cutuuuu hehe</p>
+      </button>
+
+      <button class="card" data-letter="miss">
+        <span>🥺</span>
+        <h3>WHEN I MISS UUU</h3>
+        <p>When I wanna teleport to my Rubuu</p>
+      </button>
+
+      <button class="card" data-letter="smile">
+        <span>🌷</span>
+        <h3>UR CUTUU SMILEEEE</h3>
+        <p>How dare u be this adorableee 😭</p>
+      </button>
+
+      <button class="card" data-letter="distance">
+        <span>🧸</span>
+        <h3>FAR FAR BUT MY RUBUU</h3>
+        <p>Distance is a big meanieee</p>
+      </button>
+
+      <button class="card" data-letter="promise">
+        <span>🫶</span>
+        <h3>MY LIL PROMISE TO UZZZ</h3>
+        <p>Pinky promiseee my cutuuu</p>
+      </button>
+
+      <button class="card" data-letter="forever">
+        <span>❤️</span>
+        <h3>THE BIG LOVE LETTER</h3>
+        <p>Extra extra MWAHZIESSS insideee</p>
+      </button>
+    </div>
+
+    <div class="end">I LOVE YOUZZZ SO SO SO MUCHHHH RUBUUU MWAHZIESSS 💋💗</div>
+  </main>
+
+  <div class="modal" id="modal">
+    <article class="paper">
+      <button class="close" id="close">×</button>
+      <h2 id="title"></h2>
+      <div class="text" id="text"></div>
+      <div class="sign">I LOVE YOUZZZ!! MWAHZIESSS 💋</div>
+    </article>
+  </div>
+
+  <script>
+    const letters = {
+      love: [
+        "WHY I LOVEEE UZZZ 💗",
+        "Heyyy CUTUU RUBUUU HEHEHEHHEHEE!!\n\nOKAY SO I LOVEEE SOOO MANY THINGS ABOUT UZZZ 😭💗 Ur smile, ur laugh, ur cute lil ways, ur random talks, ur silly moments and just YOUUU. Literally u being u makes me smile at my screen like an idiot hehehee.\n\nU make my days sooo much better and I'm sooo lucky I get to call u my Rubuuu. U don't have to be perfect coz I LOVEEE MY CUTUU JUST THE WAY SHE ISSS!!\n\nI LOVE YOUZZZ SOOO MUCHHHH MWAHZIESSS 💋💗"
+      ],
+      miss: [
+        "WHEN I MISS UUU 🥺",
+        "RUBUUUU I WISH I COULD TELEPORT TO U RN LIKE HELLOOO WHY ARE WE SO FAR AWAYYY 😭😭💗\n\nI just wanna sit next to u, hug u for 100000 YEARS, hold ur hand and yap about the most random stuff everrr. I wanna see ur face when u laugh and annoy u in person hehehee.\n\nImagine me giving u the BIGGEST CUTUU HUG EVER and a million lil kisses.\n\nI MISS UUU AND I LOVE YOUZZZ MWAHZIESSS 💋"
+      ],
+      smile: [
+        "UR CUTUU SMILEEEE 🌷",
+        "HEYYYY RUBUUU!! UR SMILE IS SOOO CUTUUU LIKE HOW DARE U BE THIS ADORABLEEEE 😭💗\n\nI hope u smile a lot today and everyday coz u deserve ALLLL the happy things in the whole wide world. And if I get to be the reason u smile even a tiny bit I'M GONNA BE SOOO HAPPY HEHEHEHHE.\n\nNever forget how precious u are to me okayyy??\n\nNOW GIMME A SMILEEE AND MWAHZIESSS 💋"
+      ],
+      distance: [
+        "FAR FAR BUT STILL MY RUBUU 🧸",
+        "DISTANCE IS LITERALLY SUCH A BIG MEANIEEE 😭 I wanna be there for all ur tiny moments, give u hugs whenever u need them and steal all ur attention in person hehe.\n\nBut I still LOVEEE our calls, texts, games, random reels and all the cute lil memories we're making. U make me happy even from miles awayyy.\n\nOne day we'll get all those hugs for real and I'M GONNA HOLD U SOOOOO TIGHTTT.\n\nI LOVE YOUZZZ MY CUTUU RUBUUU 💗 MWAHZIESSS"
+      ],
+      promise: [
+        "A LIL PROMISE TO UZZZ 🫶",
+        "MY RUBUUUU, I promise to keep trying to make u feel loved, heard and special. I might be a lil silly and annoying sometimes HEHEHE but I wanna always care for u properly and make u smileee.\n\nI wanna make more memories with u, laugh at dumb stuff, play games, yap for hours and be there when u need me. I wanna keep learning all ur lil likes and all the things that make u YOUUU.\n\nU deserve soooo much love and softness my cutuuuu.\n\nPINKY PROMISEEEE!! I LOVE YOUZZZ 💗 MWAHZIESSS"
+      ],
+      forever: [
+        "MY FAVVV PERSON EVER ❤️",
+        "HEY RUBUUU CUTUU PATOOOTUUU!! If u ever forget how much I LOVEEE U, come back here and read this againnn okayyy?? 😭💗\n\nU are my fav person to talk to, my fav notification, my fav cutuu to annoy and my fav girl to give all my love to hehe. I wish I could put all my love in one giant hug and send it straight to u.\n\nTHANK U FOR BEING MY RUBUUUU. This lil website is full of my silly words but every single one comes from my hearttt.\n\nI LOVE YOUZZZ I LOVE YOUZZZ I LOVE YOUZZZ SOOOO MUCHHHH!!\n\nMWAHZIESSSSS 💋💋💋💗💗💗"
+      ]
+    };
+
+    const modal = document.getElementById('modal');
+    const titleEl = document.getElementById('title');
+    const textEl = document.getElementById('text');
+
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('click', () => {
+        const key = card.getAttribute('data-letter');
+        const [title, body] = letters[key];
+        titleEl.textContent = title;
+        textEl.textContent = body;
+        modal.classList.add('open');
+      });
+    });
+
+    document.getElementById('close').addEventListener('click', () => {
+      modal.classList.remove('open');
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.classList.remove('open');
+      }
+    });
+  </script>
+</body>
+</html>
